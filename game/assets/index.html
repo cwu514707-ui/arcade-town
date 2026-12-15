@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>3D 小鎮・電玩店</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage"></div>
+<div id="tip">↑↓ 前進／後退　←→ 轉向　靠近電玩店門口按 E 開門</div>
+<div id="score">最近得分：—</div>
+<div id="hint"></div>
+<button id="openBtn">開門</button>
+<div id="dpad">
+  <button data-k="up">▲</button>
+  <button data-k="left">◀</button>
+  <button data-k="down">▼</button>
+  <button data-k="right">▶</button>
+</div>
+<div id="banner">
+  <h2>🎉 闖關完成！</h2>
+  <p>得分：<b id="bScore">0</b></p>
+  <p id="bInfo"></p>
+  <button id="bClose">繼續逛小鎮</button>
+</div>
+<iframe id="gameFrame" title="電動玩具遊戲"></iframe>
+<div id="fade"></div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
